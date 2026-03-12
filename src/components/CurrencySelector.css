@@ -1,0 +1,16 @@
+.currency-selector__container {
+    max-width: fit-content;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.currency-selector__container p {
+    margin-bottom: 10px;
+}
+
+.popular-currency__container {
+    display: flex;
+}
+
+.currency-selector__button {
+    display: flex;
+}

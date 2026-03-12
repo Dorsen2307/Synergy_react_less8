@@ -1,0 +1,52 @@
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 1.3rem;
+    background: #fafafa;
+}
+
+.input-amount {
+    font-size: 3rem;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    background: transparent;
+    width: 100%;
+    padding: 0.5rem 0;
+}
+
+.input-amount:hover {
+    outline: 1px solid #61dafb;
+
+}
+
+.exchange-rate {
+    font-size: 1rem;
+    color: #666;
+    margin: 0.5rem 0;
+}
+
+.exchange-rate-info {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 1rem;
+}
+
+.converted-amount {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin: 0.5rem 0;
+}
+
+.loading {
+    color: #61dafb;
+    font-style: italic;
+}
+
+.error {
+    color: #dc3545;
+    font-size: 0.9rem;
+}

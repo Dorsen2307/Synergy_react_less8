@@ -1,0 +1,36 @@
+.button-currency__container {
+    font-size: 14px;
+    color: #c5c3c3;
+    padding: 10px 15px;
+    background-color: transparent;
+    border-color: #dad8d8;
+    border-style: solid;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    cursor: pointer;
+    transition: all .2s;
+
+    &:hover {
+        color: #333;
+        background-color: #f5f5f5;
+    }
+}
+
+.active {
+    color: #007bff;
+    background-color: #e3f2fd;
+}
+
+.first {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-left-width: 2px;
+}
+
+.last {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-right-width: 2px;
+}
+
+
